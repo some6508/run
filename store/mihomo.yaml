@@ -409,7 +409,7 @@ rules:
   - RULE-SET,private_ip,🎯 直连访问,no-resolve
   - RULE-SET,googlefcm,🎯 直连访问
   - RULE-SET,adblockmihomo,🚫 拦截访问
-  - AND,((DST-PORT,443),(NETWORK,UDP),(NOT,((OR,((RULE-SET,cn),(RULE-SET,cn_ip,no-resolve)))))),🚫 拦截访问
+  - AND,((NETWORK,UDP),(DST-PORT,443),(NOT,((OR,((RULE-SET,cn),(RULE-SET,cn_ip,no-resolve)))))),🚫 拦截访问
   - RULE-SET,ai,🤖 OpenAi
   - RULE-SET,ai_ip,🤖 OpenAi,no-resolve
   - RULE-SET,telegram_ip,✈️ Telegram,no-resolve
