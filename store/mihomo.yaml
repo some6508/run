@@ -91,7 +91,7 @@ sub_group:
   UrlTest: &UrlTest {type: url-test, <<: *p}
   FallBack: &FallBack {type: fallback, <<: *p}
   LoadBalance: &LoadBalance {type: load-balance, strategy: sticky-sessions, <<: *p}
-  Select: &Select {type: select, include-all: true, exclude-type: DIRECT|DNS, proxies: [
+  Select: &Select {type: select, include-all: false, exclude-type: DIRECT|DNS, proxies: [
     🚀 节点选择, ♻️ 自动选择, ☁️ 故障转移, 🔮 负载均衡, 🖲️ 手动选择,
     🇭🇰 香港自动, 🇹🇼 台湾自动, 🇯🇵 日本自动, 🇺🇸 美国自动, 🇸🇬 新加坡自动, 🇺🇳 联合国自动,
     🇭🇰 香港故障, 🇹🇼 台湾故障, 🇯🇵 日本故障, 🇺🇸 美国故障, 🇸🇬 新加坡故障, 🇺🇳 联合国故障,
